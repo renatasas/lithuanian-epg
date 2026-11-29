@@ -15672,22 +15672,22 @@
   <programme start="20261129210000 +0200" stop="20261129220000 +0200" channel="LRT Televizija.lt">
     <title lang="lt">Stebuklingos Kalėdos sostinėje. Vilniaus eglės įžiebimo šventė</title>
   </programme>
-  <programme start="20261129220000 +0200" stop="20261130000000 +0200" channel="LRT Televizija.lt">
-    <title lang="lt">Džuli ir Džulija</title>
-  </programme>
-  <programme start="20261130000000 +0200" stop="20261130013500 +0200" channel="LRT Televizija.lt">
-    <title lang="lt">Mokytojų kambarys</title>
-  </programme>
-  <programme start="20261130013500 +0200" stop="20261130032500 +0200" channel="LRT Televizija.lt">
-    <title lang="lt">Visos jos tokios</title>
-  </programme>
-  <programme start="20261130032500 +0200" stop="20261130041500 +0200" channel="LRT Televizija.lt">
+  <programme start="20261129220000 +0200" stop="20261129225500 +0200" channel="LRT Televizija.lt">
     <title lang="lt">"Favoritės bistro". 1922 2/3</title>
   </programme>
-  <programme start="20261130041500 +0200" stop="20261130050500 +0200" channel="LRT Televizija.lt">
+  <programme start="20261129225500 +0200" stop="20261130005500 +0200" channel="LRT Televizija.lt">
+    <title lang="lt">Džuli ir Džulija</title>
+  </programme>
+  <programme start="20261130005500 +0200" stop="20261130023000 +0200" channel="LRT Televizija.lt">
+    <title lang="lt">Mokytojų kambarys</title>
+  </programme>
+  <programme start="20261130023000 +0200" stop="20261130042000 +0200" channel="LRT Televizija.lt">
+    <title lang="lt">Visos jos tokios</title>
+  </programme>
+  <programme start="20261130042000 +0200" stop="20261130051000 +0200" channel="LRT Televizija.lt">
     <title lang="lt">Planeta Žemė 1/4</title>
   </programme>
-  <programme start="20261130050500 +0200" stop="20261130060000 +0200" channel="LRT Televizija.lt">
+  <programme start="20261130051000 +0200" stop="20261130060000 +0200" channel="LRT Televizija.lt">
     <title lang="lt">Ledo pakrantė</title>
   </programme>
   <programme start="20261130060000 +0200" stop="20261130060200 +0200" channel="LRT Televizija.lt">
