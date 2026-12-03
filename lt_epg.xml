@@ -16076,14 +16076,8 @@
   <programme start="20261203020000 +0200" stop="20261203030000 +0200" channel="LRT PLIUS.lt">
     <title lang="lt">Stilius 1/22</title>
   </programme>
-  <programme start="20261203030000 +0200" stop="20261203033000 +0200" channel="LRT PLIUS.lt">
+  <programme start="20261203030000 +0200" stop="20261203040000 +0200" channel="LRT PLIUS.lt">
     <title lang="lt">Panorama 7/336</title>
-  </programme>
-  <programme start="20261203033000 +0200" stop="20261203035000 +0200" channel="LRT PLIUS.lt">
-    <title lang="lt">Dienos tema 7/210</title>
-  </programme>
-  <programme start="20261203035000 +0200" stop="20261203040000 +0200" channel="LRT PLIUS.lt">
-    <title lang="lt">Sportas. Orai 336</title>
   </programme>
   <programme start="20261203040000 +0200" stop="20261203043000 +0200" channel="LRT PLIUS.lt">
     <title lang="lt">Pahonia. Vytis 4/6</title>
@@ -16103,8 +16097,11 @@
   <programme start="20261203063000 +0200" stop="20261203090000 +0200" channel="LRT PLIUS.lt">
     <title lang="lt">Ryto garsai 1/133</title>
   </programme>
-  <programme start="20261203090000 +0200" stop="20261203100000 +0200" channel="LRT PLIUS.lt">
+  <programme start="20261203090000 +0200" stop="20261203095900 +0200" channel="LRT PLIUS.lt">
     <title lang="lt">LRT Aktualijų studija 2/104</title>
+  </programme>
+  <programme start="20261203095900 +0200" stop="20261203100000 +0200" channel="LRT PLIUS.lt">
+    <title lang="lt">Maltiečių sriuba 2026. Siužetai 3</title>
   </programme>
   <programme start="20261203100000 +0200" stop="20261203123000 +0200" channel="LRT PLIUS.lt">
     <title lang="lt">Labas rytas, Lietuva 6/237</title>
@@ -16356,7 +16353,7 @@
     <title lang="lt">Euromaxx 3/1</title>
   </programme>
   <programme start="20261206011400 +0200" stop="20261206020500 +0200" channel="LRT PLIUS.lt">
-    <title lang="lt">Gimtinė 1</title>
+    <title lang="lt">Gimtinė</title>
   </programme>
   <programme start="20261206020500 +0200" stop="20261206030000 +0200" channel="LRT PLIUS.lt">
     <title lang="lt">Napoleonas Kitkauskas. Kertiniai akmenys</title>
@@ -16502,8 +16499,11 @@
   <programme start="20261207063000 +0200" stop="20261207090000 +0200" channel="LRT PLIUS.lt">
     <title lang="lt">Ryto garsai 1/135</title>
   </programme>
-  <programme start="20261207090000 +0200" stop="20261207100000 +0200" channel="LRT PLIUS.lt">
+  <programme start="20261207090000 +0200" stop="20261207095900 +0200" channel="LRT PLIUS.lt">
     <title lang="lt">LRT Aktualijų studija 2/105</title>
+  </programme>
+  <programme start="20261207095900 +0200" stop="20261207100000 +0200" channel="LRT PLIUS.lt">
+    <title lang="lt">Maltiečių sriuba 2026. Siužetai 5</title>
   </programme>
   <programme start="20261207100000 +0200" stop="20261207123000 +0200" channel="LRT PLIUS.lt">
     <title lang="lt">Labas rytas, Lietuva 6/239</title>
@@ -16620,7 +16620,7 @@
     <title lang="lt">Sodininko kalendorius 1/16</title>
   </programme>
   <programme start="20261208170000 +0200" stop="20261208174500 +0200" channel="LRT PLIUS.lt">
-    <title lang="lt">Be kaukių 1/70</title>
+    <title lang="lt">Be kaukių 1/88</title>
   </programme>
   <programme start="20261208174500 +0200" stop="20261208183000 +0200" channel="LRT PLIUS.lt">
     <title lang="lt">Ponių rojus 10/19</title>
@@ -16809,7 +16809,7 @@
     <title lang="lt">Rimti reikalai 9/55</title>
   </programme>
   <programme start="20261203200000 +0200" stop="20261203210000 +0200" channel="LNK.lt">
-    <title lang="lt">Už ar prieš?</title>
+    <title lang="lt">Už ar prieš? 2/14</title>
   </programme>
   <programme start="20261203210000 +0200" stop="20261203213000 +0200" channel="LNK.lt">
     <title lang="lt">Vieno kraujo 15</title>
@@ -16938,7 +16938,7 @@
     <title lang="lt">Žinios. Sportas. Orai</title>
   </programme>
   <programme start="20261205193000 +0200" stop="20261205220500 +0200" channel="LNK.lt">
-    <title lang="lt">Lietuvos balsas</title>
+    <title lang="lt">Lietuvos balsas 13/13</title>
   </programme>
   <programme start="20261205220500 +0200" stop="20261206011000 +0200" channel="LNK.lt">
     <title lang="lt">Kopa</title>
@@ -18519,7 +18519,7 @@
     <title lang="lt">Šeškinės 20</title>
   </programme>
   <programme start="20261204143000 +0200" stop="20261204153000 +0200" channel="Info TV.lt">
-    <title lang="lt">Už ar prieš?</title>
+    <title lang="lt">Už ar prieš? 2/14</title>
   </programme>
   <programme start="20261204153000 +0200" stop="20261204160000 +0200" channel="Info TV.lt">
     <title lang="lt">KK2</title>
@@ -18612,16 +18612,16 @@
     <title lang="lt">KK2</title>
   </programme>
   <programme start="20261205110000 +0200" stop="20261205120000 +0200" channel="Info TV.lt">
-    <title lang="lt">Bus visko</title>
+    <title lang="lt">Bus visko 12/13</title>
   </programme>
   <programme start="20261205120000 +0200" stop="20261205130000 +0200" channel="Info TV.lt">
-    <title lang="lt">Už ar prieš?</title>
+    <title lang="lt">Už ar prieš? 2/14</title>
   </programme>
   <programme start="20261205130000 +0200" stop="20261205140000 +0200" channel="Info TV.lt">
     <title lang="lt">Labas vakaras, Lietuva</title>
   </programme>
   <programme start="20261205140000 +0200" stop="20261205150000 +0200" channel="Info TV.lt">
-    <title lang="lt">Bus visko</title>
+    <title lang="lt">Bus visko 12/13</title>
   </programme>
   <programme start="20261205150000 +0200" stop="20261205160000 +0200" channel="Info TV.lt">
     <title lang="lt">Šeškinės 20 6/14</title>
@@ -18741,7 +18741,7 @@
     <title lang="lt">Žinios</title>
   </programme>
   <programme start="20261206210000 +0200" stop="20261206220000 +0200" channel="Info TV.lt">
-    <title lang="lt">Už ar prieš?</title>
+    <title lang="lt">Už ar prieš? 2/14</title>
   </programme>
   <programme start="20261206220000 +0200" stop="20261206223000 +0200" channel="Info TV.lt">
     <title lang="lt">Gamtoje nėra pasakų</title>
@@ -19607,10 +19607,10 @@
   <programme start="20261204220000 +0200" stop="20261204233000 +0200" channel="TV6.lt">
     <title lang="lt">UEFA salės futbolo Čempionų lygos rungtynės. Lisabonos „Benfica“ - "Kauno Žalgiris"</title>
   </programme>
-  <programme start="20261204233000 +0200" stop="20261205015000 +0200" channel="TV6.lt">
+  <programme start="20261204233000 +0200" stop="20261205013500 +0200" channel="TV6.lt">
     <title lang="lt">galvOK 7/21</title>
   </programme>
-  <programme start="20261205015000 +0200" stop="20261205063000 +0200" channel="TV6.lt">
+  <programme start="20261205013500 +0200" stop="20261205063000 +0200" channel="TV6.lt">
     <title lang="lt">Kolonija</title>
   </programme>
   <programme start="20261205063000 +0200" stop="20261205073000 +0200" channel="TV6.lt">
@@ -20441,26 +20441,29 @@
   <programme start="20261203070000 +0200" stop="20261203090000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Vokietijos taurė. "Bayern" - "Hertha BSC" 15</title>
   </programme>
-  <programme start="20261203090000 +0200" stop="20261203110000 +0200" channel="GO3 Sport 1 (LT).lt">
+  <programme start="20261203090000 +0200" stop="20261203103900 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">NCAA 18</title>
   </programme>
-  <programme start="20261203110000 +0200" stop="20261203130000 +0200" channel="GO3 Sport 1 (LT).lt">
+  <programme start="20261203103900 +0200" stop="20261203111000 +0200" channel="GO3 Sport 1 (LT).lt">
+    <title lang="lt">NBA liepsnoja 6</title>
+  </programme>
+  <programme start="20261203111000 +0200" stop="20261203130000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Pasaulio čempionato atranka. Bosnija ir Hercegovina - Lietuva 29</title>
   </programme>
   <programme start="20261203130000 +0200" stop="20261203150000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Pasaulio čempionato atranka. Suomija - Estija 30</title>
   </programme>
-  <programme start="20261203150000 +0200" stop="20261203170000 +0200" channel="GO3 Sport 1 (LT).lt">
+  <programme start="20261203150000 +0200" stop="20261203165400 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Šveicarijos lyga 41</title>
   </programme>
-  <programme start="20261203170000 +0200" stop="20261203190000 +0200" channel="GO3 Sport 1 (LT).lt">
+  <programme start="20261203165400 +0200" stop="20261203190000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Šveicarijos lyga 43</title>
   </programme>
   <programme start="20261203190000 +0200" stop="20261203210000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">LaLiga. "Barcelona" - "Atlético" 72</title>
   </programme>
   <programme start="20261203210000 +0200" stop="20261203213000 +0200" channel="GO3 Sport 1 (LT).lt">
-    <title lang="lt">Vokietijos taurė 19</title>
+    <title lang="lt">Vokietijos taurė. Highlights Show 19</title>
   </programme>
   <programme start="20261203213000 +0200" stop="20261204000000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Eurolygos rungtynės. "Real" - "Barcelona" 110</title>
@@ -20474,43 +20477,40 @@
   <programme start="20261204050000 +0200" stop="20261204070000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">LaLiga. "Real Sociedad" - "Real" 71</title>
   </programme>
-  <programme start="20261204070000 +0200" stop="20261204090000 +0200" channel="GO3 Sport 1 (LT).lt">
+  <programme start="20261204070000 +0200" stop="20261204083500 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">NCAA 20</title>
   </programme>
-  <programme start="20261204090000 +0200" stop="20261204110000 +0200" channel="GO3 Sport 1 (LT).lt">
+  <programme start="20261204083500 +0200" stop="20261204103000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Šveicarijos lyga 43</title>
   </programme>
-  <programme start="20261204110000 +0200" stop="20261204130000 +0200" channel="GO3 Sport 1 (LT).lt">
+  <programme start="20261204103000 +0200" stop="20261204123000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Šveicarijos lyga 44</title>
   </programme>
-  <programme start="20261204130000 +0200" stop="20261204150000 +0200" channel="GO3 Sport 1 (LT).lt">
+  <programme start="20261204123000 +0200" stop="20261204144000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Eurolygos rungtynės. "Virtus" - "Partizan" 111</title>
   </programme>
-  <programme start="20261204150000 +0200" stop="20261204170000 +0200" channel="GO3 Sport 1 (LT).lt">
+  <programme start="20261204144000 +0200" stop="20261204172000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Vokietijos taurė. "Bayer" - "Leipzig" 16</title>
   </programme>
-  <programme start="20261204170000 +0200" stop="20261204190000 +0200" channel="GO3 Sport 1 (LT).lt">
+  <programme start="20261204172000 +0200" stop="20261204191500 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Vokietijos taurė. "Eintracht" - "Borussia" 17</title>
   </programme>
-  <programme start="20261204190000 +0200" stop="20261204194500 +0200" channel="GO3 Sport 1 (LT).lt">
+  <programme start="20261204191500 +0200" stop="20261204194500 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">NBA apžvalga 3607</title>
   </programme>
   <programme start="20261204194500 +0200" stop="20261204221500 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Eurolygos rungtynės. Kauno „Žalgiris“ - Dubajaus „Basketball“</title>
   </programme>
-  <programme start="20261204221500 +0200" stop="20261205010500 +0200" channel="GO3 Sport 1 (LT).lt">
-    <title lang="lt">One Championship 271</title>
+  <programme start="20261204221500 +0200" stop="20261205012000 +0200" channel="GO3 Sport 1 (LT).lt">
+    <title lang="lt">One Championship. ONE Friday Fights 181 271</title>
   </programme>
-  <programme start="20261205010500 +0200" stop="20261205034500 +0200" channel="GO3 Sport 1 (LT).lt">
+  <programme start="20261205012000 +0200" stop="20261205043000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">NBA rungtynės. "Knicks" - "Bulls" 53</title>
   </programme>
-  <programme start="20261205034500 +0200" stop="20261205045500 +0200" channel="GO3 Sport 1 (LT).lt">
-    <title lang="lt">Bobslėjaus ir skeletono pasaulio taurė 16</title>
-  </programme>
-  <programme start="20261205045500 +0200" stop="20261205054500 +0200" channel="GO3 Sport 1 (LT).lt">
+  <programme start="20261205043000 +0200" stop="20261205052500 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Bobslėjaus ir skeletono pasaulio taurė 17</title>
   </programme>
-  <programme start="20261205054500 +0200" stop="20261205070000 +0200" channel="GO3 Sport 1 (LT).lt">
+  <programme start="20261205052500 +0200" stop="20261205070000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Bobslėjaus ir skeletono pasaulio taurė 18</title>
   </programme>
   <programme start="20261205070000 +0200" stop="20261205090000 +0200" channel="GO3 Sport 1 (LT).lt">
@@ -20522,14 +20522,8 @@
   <programme start="20261205110000 +0200" stop="20261205130000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Eurolygos rungtynės. "Besiktas" - "Panathinaikos" 112</title>
   </programme>
-  <programme start="20261205130000 +0200" stop="20261205150000 +0200" channel="GO3 Sport 1 (LT).lt">
+  <programme start="20261205130000 +0200" stop="20261205160000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Eurolygos rungtynės. "Baskonia" - "Maccabi" 114</title>
-  </programme>
-  <programme start="20261205150000 +0200" stop="20261205153000 +0200" channel="GO3 Sport 1 (LT).lt">
-    <title lang="lt">NBA liepsnoja 6</title>
-  </programme>
-  <programme start="20261205153000 +0200" stop="20261205160000 +0200" channel="GO3 Sport 1 (LT).lt">
-    <title lang="lt">Fastzone 34</title>
   </programme>
   <programme start="20261205160000 +0200" stop="20261205185000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Zuffa Boxing 45</title>
@@ -20583,7 +20577,7 @@
     <title lang="lt">LaLiga. "Athletic" - "Real" 74</title>
   </programme>
   <programme start="20261206191500 +0200" stop="20261206194500 +0200" channel="GO3 Sport 1 (LT).lt">
-    <title lang="lt">Vokietijos taurė 19</title>
+    <title lang="lt">Vokietijos taurė. Highlights Show 19</title>
   </programme>
   <programme start="20261206194500 +0200" stop="20261206215000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Serie A. "Lazio" - "Atalanta" 61</title>
@@ -20607,7 +20601,7 @@
     <title lang="lt">Nyderlandų lyga. "Heerenveen" - "Cambuur" 12</title>
   </programme>
   <programme start="20261207105000 +0200" stop="20261207112000 +0200" channel="GO3 Sport 1 (LT).lt">
-    <title lang="lt">Vokietijos taurė 19</title>
+    <title lang="lt">Vokietijos taurė. Highlights Show 19</title>
   </programme>
   <programme start="20261207112000 +0200" stop="20261207132000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Šveicarijos lyga 45</title>
@@ -20625,7 +20619,7 @@
     <title lang="lt">NCAA 21</title>
   </programme>
   <programme start="20261207180000 +0200" stop="20261207195500 +0200" channel="GO3 Sport 1 (LT).lt">
-    <title lang="lt">NCAA. NC State - Tennessee 22</title>
+    <title lang="lt">NCAA 22</title>
   </programme>
   <programme start="20261207195500 +0200" stop="20261207215000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">NBA rungtynės. Hiustono „Rockets“ - Finikso „Suns“</title>
@@ -20637,7 +20631,7 @@
     <title lang="lt">NHL. "Canadiens" - "Panthers" 12</title>
   </programme>
   <programme start="20261208020000 +0200" stop="20261208043000 +0200" channel="GO3 Sport 1 (LT).lt">
-    <title lang="lt">NBA rungtynės. Pacers - Heat 86</title>
+    <title lang="lt">NBA rungtynės 86</title>
   </programme>
   <programme start="20261208043000 +0200" stop="20261208050500 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">NBA apžvalga 3607</title>
@@ -20667,7 +20661,7 @@
     <title lang="lt">Europos taurė. "Šiauliai" - "Frankfurt" 33</title>
   </programme>
   <programme start="20261208203000 +0200" stop="20261208223000 +0200" channel="GO3 Sport 1 (LT).lt">
-    <title lang="lt">NHL. Avalanche - Islanders 20</title>
+    <title lang="lt">NHL 20</title>
   </programme>
   <programme start="20261208223000 +0200" stop="20261209003000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Krepšinis: ACB league 2023/24. "Barcelona" - "Lleida" 18</title>
@@ -20682,7 +20676,7 @@
     <title lang="lt">Serie A. "Lazio" - "Atalanta" 61</title>
   </programme>
   <programme start="20261209070000 +0200" stop="20261209090000 +0200" channel="GO3 Sport 1 (LT).lt">
-    <title lang="lt">NBA rungtynės. Pacers - Heat 86</title>
+    <title lang="lt">NBA rungtynės 86</title>
   </programme>
   <programme start="20261209090000 +0200" stop="20261209110000 +0200" channel="GO3 Sport 1 (LT).lt">
     <title lang="lt">Bundesliga. "Eintracht" - "Werder" 28</title>
@@ -20711,26 +20705,29 @@
   <programme start="20261203050500 +0200" stop="20261203070000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">LaLiga. "Barcelona" - "Atlético" 72</title>
   </programme>
-  <programme start="20261203070000 +0200" stop="20261203090000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261203070000 +0200" stop="20261203084500 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Ligue 1. PSG - "Lorient" 12</title>
   </programme>
-  <programme start="20261203090000 +0200" stop="20261203110000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261203084500 +0200" stop="20261203105000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Vokietijos taurė. "Eintracht" - "Borussia" 17</title>
   </programme>
-  <programme start="20261203110000 +0200" stop="20261203130000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261203105000 +0200" stop="20261203124500 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">NCAA 20</title>
   </programme>
-  <programme start="20261203130000 +0200" stop="20261203150000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261203124500 +0200" stop="20261203144000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Pasaulio čempionato atranka. Izraelis - Latvija 31</title>
   </programme>
-  <programme start="20261203150000 +0200" stop="20261203170000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261203144000 +0200" stop="20261203151000 +0200" channel="GO3 Sport 2 (LT).lt">
+    <title lang="lt">Lengvoji atletika 6</title>
+  </programme>
+  <programme start="20261203151000 +0200" stop="20261203170000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Serie A. "Cagliari" - "Milan" 58</title>
   </programme>
   <programme start="20261203170000 +0200" stop="20261203190000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">LaLiga. "Real Sociedad" - "Real" 71</title>
   </programme>
   <programme start="20261203190000 +0200" stop="20261203193000 +0200" channel="GO3 Sport 2 (LT).lt">
-    <title lang="lt">Vokietijos taurė 19</title>
+    <title lang="lt">Vokietijos taurė. Highlights Show 19</title>
   </programme>
   <programme start="20261203193000 +0200" stop="20261203220000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Eurolygos rungtynės. "Fenerbahce" - "Crvena Zvezda" 109</title>
@@ -20738,68 +20735,62 @@
   <programme start="20261203220000 +0200" stop="20261204001500 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Eurolygos rungtynės. "Baskonia" - "Maccabi" 114</title>
   </programme>
-  <programme start="20261204001500 +0200" stop="20261204012500 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261204001500 +0200" stop="20261204012000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Bobslėjaus ir skeletono pasaulio taurė 5</title>
   </programme>
-  <programme start="20261204012500 +0200" stop="20261204021500 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261204012000 +0200" stop="20261204021500 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Bobslėjaus ir skeletono pasaulio taurė 6</title>
   </programme>
-  <programme start="20261204021500 +0200" stop="20261204030500 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261204021500 +0200" stop="20261204030000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Bobslėjaus ir skeletono pasaulio taurė 7</title>
   </programme>
-  <programme start="20261204030500 +0200" stop="20261204050000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261204030000 +0200" stop="20261204045000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Bobslėjaus ir skeletono pasaulio taurė 8</title>
   </programme>
-  <programme start="20261204050000 +0200" stop="20261204070000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261204045000 +0200" stop="20261204070000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Eurolygos rungtynės. "Virtus" - "Partizan" 111</title>
   </programme>
-  <programme start="20261204070000 +0200" stop="20261204090000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261204070000 +0200" stop="20261204090500 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Eurolygos rungtynės. "Anadolu Efes" - "Valencia" 108</title>
   </programme>
-  <programme start="20261204090000 +0200" stop="20261204110000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261204090500 +0200" stop="20261204112000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Eurolygos rungtynės. "Real" - "Barcelona" 110</title>
   </programme>
-  <programme start="20261204110000 +0200" stop="20261204113000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261204112000 +0200" stop="20261204114900 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Tenisas: ATP turas šią savaitę 47</title>
   </programme>
-  <programme start="20261204113000 +0200" stop="20261204120000 +0200" channel="GO3 Sport 2 (LT).lt">
-    <title lang="lt">Futbolas: Serie A 14</title>
-  </programme>
-  <programme start="20261204120000 +0200" stop="20261204140000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261204114900 +0200" stop="20261204135000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Vokietijos taurė. "Bayern" - "Hertha BSC" 15</title>
   </programme>
-  <programme start="20261204140000 +0200" stop="20261204160000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261204135000 +0200" stop="20261204155400 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Vokietijos taurė. "Eintracht" - "Borussia" 18</title>
   </programme>
-  <programme start="20261204160000 +0200" stop="20261204163000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261204155400 +0200" stop="20261204162500 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">NBA apžvalga 3607</title>
   </programme>
-  <programme start="20261204163000 +0200" stop="20261204184500 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261204162500 +0200" stop="20261204184500 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">NBA rungtynės. "Wizards" - "Heat" 55</title>
   </programme>
   <programme start="20261204184500 +0200" stop="20261204211500 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Eurolygos rungtynės. "Besiktas" - "Panathinaikos" 112</title>
   </programme>
-  <programme start="20261204211500 +0200" stop="20261204231500 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261204211500 +0200" stop="20261204225500 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">NCAA 19</title>
   </programme>
-  <programme start="20261204231500 +0200" stop="20261204234500 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261204225500 +0200" stop="20261204232000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Futbolas: Bundesliga 15</title>
   </programme>
-  <programme start="20261204234500 +0200" stop="20261205024000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261204232000 +0200" stop="20261205022500 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Zuffa Boxing 45</title>
   </programme>
-  <programme start="20261205024000 +0200" stop="20261205044000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261205022500 +0200" stop="20261205045500 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Eurolygos rungtynės. "Olympiacos" - ASVEL 113</title>
   </programme>
-  <programme start="20261205044000 +0200" stop="20261205070000 +0200" channel="GO3 Sport 2 (LT).lt">
+  <programme start="20261205045500 +0200" stop="20261205070000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">NBA rungtynės. "Hornets" - "Celtics" 54</title>
   </programme>
-  <programme start="20261205070000 +0200" stop="20261205095000 +0200" channel="GO3 Sport 2 (LT).lt">
-    <title lang="lt">One Championship 271</title>
-  </programme>
-  <programme start="20261205095000 +0200" stop="20261205105000 +0200" channel="GO3 Sport 2 (LT).lt">
-    <title lang="lt">Dviračių sportas 11</title>
+  <programme start="20261205070000 +0200" stop="20261205105000 +0200" channel="GO3 Sport 2 (LT).lt">
+    <title lang="lt">One Championship. ONE Friday Fights 181 271</title>
   </programme>
   <programme start="20261205105000 +0200" stop="20261205125000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Vokietijos taurė. "Stuttgart" - "Dynamo Dresden" 14</title>
@@ -20853,7 +20844,7 @@
     <title lang="lt">Serie A. "Lazio" - "Atalanta" 61</title>
   </programme>
   <programme start="20261206183000 +0200" stop="20261206213500 +0200" channel="GO3 Sport 2 (LT).lt">
-    <title lang="lt">Boksas: Salita Promotions 1</title>
+    <title lang="lt">One Championship. ONE Friday Fights 181 271</title>
   </programme>
   <programme start="20261206213500 +0200" stop="20261206234500 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Serie A. "Milan" - "Parma" 62</title>
@@ -20898,7 +20889,7 @@
     <title lang="lt">NCAA 21</title>
   </programme>
   <programme start="20261207223000 +0200" stop="20261208002500 +0200" channel="GO3 Sport 2 (LT).lt">
-    <title lang="lt">NCAA. NC State - Tennessee 22</title>
+    <title lang="lt">NCAA 22</title>
   </programme>
   <programme start="20261208002500 +0200" stop="20261208022500 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Eurolygos rungtynės. "Besiktas" - "Panathinaikos" 112</title>
@@ -20925,7 +20916,7 @@
     <title lang="lt">NBA liepsnoja 6</title>
   </programme>
   <programme start="20261208153500 +0200" stop="20261208175500 +0200" channel="GO3 Sport 2 (LT).lt">
-    <title lang="lt">NBA rungtynės. Pacers - Heat 86</title>
+    <title lang="lt">NBA rungtynės 86</title>
   </programme>
   <programme start="20261208175500 +0200" stop="20261208200000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">Krepšinis: ACB league 2023/24. "Coruña" - "Real" 20</title>
@@ -20958,7 +20949,7 @@
     <title lang="lt">NHL. "Canadiens" - "Panthers" 12</title>
   </programme>
   <programme start="20261209110000 +0200" stop="20261209125500 +0200" channel="GO3 Sport 2 (LT).lt">
-    <title lang="lt">NCAA. NC State - Tennessee 22</title>
+    <title lang="lt">NCAA 22</title>
   </programme>
   <programme start="20261209125500 +0200" stop="20261209145000 +0200" channel="GO3 Sport 2 (LT).lt">
     <title lang="lt">NCAA 23</title>
